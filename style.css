@@ -47,7 +47,7 @@ button {
   display: flex;
   width: 100%;
 }
-.services_header {
+.services__header {
   display: flex;
   align-items: center;
 }
@@ -57,10 +57,10 @@ button {
   font-size: 28px;
 }
 
-.header__divider--tablet,
-.header__call--tablet,
-.header__chat--tablet,
-.header__profile--tablet,
+.header__divider--viewport--tablet,
+.header__call--viewport--tablet,
+.header__chat--viewport--tablet,
+.header__profile--viewport--tablet,
 .header__button-text {
   display: none;
 }
@@ -93,11 +93,11 @@ button {
   border: 2px solid #b8ffec;
 }
 
-.services__text--tablet,
-.services__text--desktop {
+.services__text--viewport--tablet,
+.services__text--viewport--desktop {
   display: none;
 }
-.services__text--mobile {
+.services__text--viewport--mobile {
   padding: 24px 16px 0 16px;
   font-size: 14px;
   color: #1b1c21;
@@ -129,10 +129,10 @@ button {
 }
 
 @media (min-width: 768px) {
-  .header__divider--tablet,
-  .header__call--tablet,
-  .header__chat--tablet,
-  .header__profile--tablet {
+  .header__divider--viewport--tablet,
+  .header__call--viewport--tablet,
+  .header__chat--viewport--tablet,
+  .header__profile--viewport--tablet {
     display: flex;
   }
   .header__logo {
@@ -146,7 +146,7 @@ button {
     display: flex;
     padding: 32px 24px;
   }
-  .services__text--tablet {
+  .services__text--viewport--tablet {
     display: block;
     font-size: 14px;
     font-weight: 400;
@@ -160,7 +160,7 @@ button {
     height: auto;
     border-radius: 7px;
   }
-  .services__text--mobile {
+  .services__text--viewport--mobile {
     display: none;
   }
 }
@@ -168,10 +168,10 @@ button {
   .services__content {
     display: flex;
   }
-  .services__text--tablet {
+  .services__text--viewport--tablet {
     display: none;
   }
-  .services__text--desktop {
+  .services__text--viewport--desktop {
     display: block;
     letter-spacing: 0.2px;
   }
@@ -181,11 +181,11 @@ button {
     gap: 10px;
   }
   .header__menu,
-  .header__divider--tablet,
+  .header__divider--viewport--tablet,
   .header__logo,
-  .header__call--tablet,
-  .header__chat--tablet,
-  .header__profile--tablet,
+  .header__call--viewport--tablet,
+  .header__chat--viewport--tablet,
+  .header__profile--viewport--tablet,
   .header__divider,
   .services__shadows {
     display: none;
@@ -204,7 +204,7 @@ button {
     border: none;
   }
   .header__repair,
-  .header__checkstatus {
+  .header__check-status {
     display: flex;
     gap: 8px;
     align-items: center;
